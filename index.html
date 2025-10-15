@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>数字炸弹（进阶级）</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1>第二关：数字炸弹（进阶级）</h1>
+        <p>游戏目标：在限定次数和时间内猜出隐藏数字，避免猜中“炸弹数字”</p >
+        
+        <div class="game-info">
+            <p>剩余次数：<span id="guess-count">8</span></p >
+            <p>剩余时间：<span id="time-left">90</span> 秒</p >
+            <p>范围：<span id="range">1-100</span></p >
+            <p id="hint">请点击“开始游戏”</p >
+        </div>
+        
+        <div class="input-area">
+            <button id="start-btn">开始游戏</button>
+            <input type="number" id="guess-input" placeholder="输入1-100的数字" disabled>
+            <button id="guess-btn" disabled>猜数字</button>
+        </div>
+        
+        <div class="result-area" id="result"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
